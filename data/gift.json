@@ -1,0 +1,65 @@
+{
+  "recipient": "Maria",
+  "sender": "Tudor",
+  "title": "Pentru cea care face lumea mea mai frumoasă",
+  "subtitle": "O mică surpriză digitală, creată doar pentru tine.",
+  "heroMessage": "Unele povești merită păstrate în fotografii. A noastră merită un loc întreg doar al ei.",
+  "relationshipStart": "2024-09-14T18:30:00",
+  "nextAnniversary": "2026-09-14T18:30:00",
+  "finalMessage": "Te-aș alege din nou, în fiecare poveste și în fiecare viață.",
+  "footerMessage": "Creat cu drag, pentru o amintire care rămâne.",
+  "theme": {
+    "accent": "#be185d",
+    "accentSoft": "#f9a8d4",
+    "cream": "#fff7ed",
+    "wine": "#701a3d"
+  },
+  "music": {
+    "title": "Melodia noastră",
+    "artist": "Adaugă artistul",
+    "src": "/music/save_your_tears.mp3"
+  },
+  "timeline": [
+    {
+      "date": "14 septembrie 2024",
+      "title": "Prima noastră întâlnire",
+      "description": "Ziua în care o conversație simplă s-a transformat în începutul poveștii noastre."
+    },
+    {
+      "date": "28 septembrie 2024",
+      "title": "Prima fotografie împreună",
+      "description": "Un moment obișnuit care a devenit una dintre amintirile mele preferate."
+    },
+    {
+      "date": "12 februarie 2025",
+      "title": "Prima aniversare importantă",
+      "description": "Am înțeles că cele mai frumoase cadouri sunt momentele trăite împreună."
+    },
+    {
+      "date": "Astăzi",
+      "title": "Povestea continuă",
+      "description": "Încă scriem fiecare capitol, cu zâmbete, planuri și multe fotografii."
+    }
+  ],
+  "photos": [
+    { "src": "/images/memory-1.svg", "alt": "Amintire romantică 1", "caption": "Prima noastră aventură" },
+    { "src": "/images/memory-2.svg", "alt": "Amintire romantică 2", "caption": "Un apus doar pentru noi" },
+    { "src": "/images/memory-3.svg", "alt": "Amintire romantică 3", "caption": "Ziua cu cele mai multe zâmbete" },
+    { "src": "/images/memory-4.svg", "alt": "Amintire romantică 4", "caption": "Locul nostru preferat" },
+    { "src": "/images/memory-5.svg", "alt": "Amintire romantică 5", "caption": "O zi pe care n-o uit" },
+    { "src": "/images/memory-6.svg", "alt": "Amintire romantică 6", "caption": "Împreună e mai frumos" }
+  ],
+  "reasons": [
+    "Îmi faci zilele mai luminoase.",
+    "Mă înțelegi chiar și fără cuvinte.",
+    "Ai un zâmbet care schimbă atmosfera.",
+    "Transformi momentele simple în amintiri.",
+    "Mă inspiri să fiu mai bun.",
+    "Ai grijă de oamenii pe care îi iubești.",
+    "Râdem împreună din lucruri mărunte.",
+    "Pot fi eu însumi lângă tine.",
+    "Ai adus liniște și culoare în viața mea.",
+    "Pentru că tu ești tu — și asta îmi este suficient."
+  ],
+  "letter": "Dragă Maria,\n\nAm creat acest loc pentru toate lucrurile pe care uneori nu reușesc să le spun suficient de clar. Îți mulțumesc pentru răbdare, pentru fiecare zâmbet și pentru felul în care faci ca momentele obișnuite să conteze.\n\nNu știu exact unde ne va duce povestea noastră, dar știu că îmi place fiecare pas pe care îl facem împreună.\n\nCu drag,\nTudor"
+}
