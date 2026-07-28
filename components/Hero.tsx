@@ -31,14 +31,19 @@ export function Hero({ gift }: { gift: Gift }) {
           <div className="relative flex h-full flex-col justify-between overflow-hidden rounded-[3rem] border border-white/60 bg-white/55 p-7 shadow-2xl shadow-rose-950/15 backdrop-blur-xl dark:border-white/10 dark:bg-white/5">
             <div className="text-sm uppercase tracking-[.28em] text-rose-700 dark:text-rose-300">Pentru</div>
             <div className="text-center">
-              <Image
-                src="/images/maria-pixel-character.png"
-                alt={`Personaj pixel-art creat pentru ${gift.recipient}`}
-                width={160}
-                height={389}
-                priority
-                className="mx-auto h-52 w-auto [image-rendering:pixelated] drop-shadow-[0_14px_18px_rgba(76,5,25,.3)] sm:h-60"
-              />
+              <div className="pixel-character-stage">
+                <div className="pixel-heart-rays" aria-hidden="true">
+                  {Array.from({ length: 12 }, (_, index) => <span key={index}>♥</span>)}
+                </div>
+                <Image
+                  src="/images/maria-pixel-character.png"
+                  alt={`Personaj pixel-art creat pentru ${gift.recipient}`}
+                  width={160}
+                  height={389}
+                  priority
+                  className="pixel-character h-52 w-auto [image-rendering:pixelated] sm:h-60"
+                />
+              </div>
               <div className="mt-2 font-serif text-5xl font-semibold text-rose-950 dark:text-white sm:text-6xl">{gift.recipient}</div>
               <p className="mx-auto mt-4 max-w-xs leading-7 text-zinc-600 dark:text-zinc-300">{gift.subtitle}</p>
             </div>

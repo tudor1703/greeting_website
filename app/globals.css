@@ -12,6 +12,89 @@ body { margin: 0; background: #fff7ed; color: #3f3f46; font-family: var(--font-m
 a, button { -webkit-tap-highlight-color: transparent; }
 button { cursor: pointer; }
 
+.pixel-character-stage {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  justify-content: center;
+}
+
+.pixel-character-stage::before {
+  position: absolute;
+  left: 50%;
+  top: 45%;
+  z-index: -2;
+  width: 11rem;
+  height: 11rem;
+  content: "";
+  transform: translate(-50%, -50%);
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgba(251, 113, 133, .3) 0%, rgba(244, 63, 94, .12) 42%, transparent 72%);
+  filter: blur(5px);
+  animation: pixel-heart-glow 2.8s ease-in-out infinite;
+}
+
+.pixel-character {
+  position: relative;
+  z-index: 2;
+  filter: drop-shadow(0 14px 18px rgba(76, 5, 25, .3));
+  animation: pixel-character-float 3.2s ease-in-out infinite;
+}
+
+.pixel-heart-rays {
+  position: absolute;
+  left: 50%;
+  top: 43%;
+  z-index: -1;
+  width: 0;
+  height: 0;
+  animation: pixel-heart-orbit 18s linear infinite;
+}
+
+.pixel-heart-rays span {
+  position: absolute;
+  left: -.45rem;
+  top: -.45rem;
+  color: #fb7185;
+  font-size: 1rem;
+  line-height: 1;
+  text-shadow: 0 0 7px rgba(251, 113, 133, .95), 0 0 15px rgba(244, 63, 94, .6);
+  transform: rotate(var(--heart-angle)) translateY(-5.6rem);
+  animation: pixel-heart-twinkle 2.2s ease-in-out infinite;
+}
+
+.pixel-heart-rays span:nth-child(1) { --heart-angle: 0deg; }
+.pixel-heart-rays span:nth-child(2) { --heart-angle: 30deg; animation-delay: -.25s; }
+.pixel-heart-rays span:nth-child(3) { --heart-angle: 60deg; animation-delay: -.5s; }
+.pixel-heart-rays span:nth-child(4) { --heart-angle: 90deg; animation-delay: -.75s; }
+.pixel-heart-rays span:nth-child(5) { --heart-angle: 120deg; animation-delay: -1s; }
+.pixel-heart-rays span:nth-child(6) { --heart-angle: 150deg; animation-delay: -1.25s; }
+.pixel-heart-rays span:nth-child(7) { --heart-angle: 180deg; animation-delay: -1.5s; }
+.pixel-heart-rays span:nth-child(8) { --heart-angle: 210deg; animation-delay: -1.75s; }
+.pixel-heart-rays span:nth-child(9) { --heart-angle: 240deg; animation-delay: -2s; }
+.pixel-heart-rays span:nth-child(10) { --heart-angle: 270deg; animation-delay: -.35s; }
+.pixel-heart-rays span:nth-child(11) { --heart-angle: 300deg; animation-delay: -.85s; }
+.pixel-heart-rays span:nth-child(12) { --heart-angle: 330deg; animation-delay: -1.35s; }
+
+@keyframes pixel-character-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes pixel-heart-orbit {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes pixel-heart-twinkle {
+  0%, 100% { opacity: .38; scale: .75; }
+  50% { opacity: 1; scale: 1.18; }
+}
+
+@keyframes pixel-heart-glow {
+  0%, 100% { opacity: .65; scale: .92; }
+  50% { opacity: 1; scale: 1.08; }
+}
+
 @layer components {
   .glass-card { @apply rounded-[2rem] border border-white/70 bg-white/60 shadow-xl shadow-rose-950/10 backdrop-blur-xl dark:border-white/10 dark:bg-white/5; }
   .eyebrow { @apply mb-3 text-xs font-bold uppercase tracking-[.28em] text-rose-700 dark:text-rose-300; }
