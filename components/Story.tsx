@@ -11,7 +11,7 @@ export function Story({ timeline }: { timeline: Gift["timeline"] }) {
           {timeline.map((item, index) => (
             <div key={item.title} className={`relative mb-10 grid md:grid-cols-2 ${index % 2 ? "md:[&>div:first-child]:col-start-2" : ""}`}>
               <span className="absolute left-5 top-7 z-10 -translate-x-1/2 rounded-full bg-rose-800 p-2 text-white shadow-lg md:left-1/2"><Heart className="h-3.5 w-3.5 fill-current" /></span>
-              <div className={`${index % 2 ? "md:pl-12" : "pl-12 md:pl-0 md:pr-12"}`}>
+              <div className={`pl-12 ${index % 2 ? "md:pl-12" : "md:pl-0 md:pr-12"}`}>
                 <div className="glass-card p-6 transition duration-300 hover:-translate-y-1">
                   <p className="text-xs font-semibold uppercase tracking-[.2em] text-rose-700 dark:text-rose-300">{item.date}</p>
                   <h3 className="mt-2 font-serif text-3xl font-semibold text-rose-950 dark:text-rose-50">{item.title}</h3>
