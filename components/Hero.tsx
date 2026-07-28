@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { ArrowDown, Heart } from "lucide-react";
+import Image from "next/image";
 import type { Gift } from "./types";
 
 export function Hero({ gift }: { gift: Gift }) {
@@ -30,8 +31,15 @@ export function Hero({ gift }: { gift: Gift }) {
           <div className="relative flex h-full flex-col justify-between overflow-hidden rounded-[3rem] border border-white/60 bg-white/55 p-7 shadow-2xl shadow-rose-950/15 backdrop-blur-xl dark:border-white/10 dark:bg-white/5">
             <div className="text-sm uppercase tracking-[.28em] text-rose-700 dark:text-rose-300">Pentru</div>
             <div className="text-center">
-              <Heart className="mx-auto h-16 w-16 fill-rose-700 text-rose-700 drop-shadow-xl dark:fill-rose-300 dark:text-rose-300" />
-              <div className="mt-6 font-serif text-6xl font-semibold text-rose-950 dark:text-white">{gift.recipient}</div>
+              <Image
+                src="/images/maria-pixel-character.png"
+                alt={`Personaj pixel-art creat pentru ${gift.recipient}`}
+                width={160}
+                height={389}
+                priority
+                className="mx-auto h-52 w-auto [image-rendering:pixelated] drop-shadow-[0_14px_18px_rgba(76,5,25,.3)] sm:h-60"
+              />
+              <div className="mt-2 font-serif text-5xl font-semibold text-rose-950 dark:text-white sm:text-6xl">{gift.recipient}</div>
               <p className="mx-auto mt-4 max-w-xs leading-7 text-zinc-600 dark:text-zinc-300">{gift.subtitle}</p>
             </div>
             <div className="flex items-center justify-between text-xs text-zinc-500 dark:text-zinc-400"><span>O amintire digitală</span><span>♥</span></div>
